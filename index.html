@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OC-Movies</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>OC-Movies</h1>
+    </header>
+
+    <main>
+      <!-- Section Meilleur Film -->
+      <section id="meilleur-film">
+        <h2>Meilleur Film</h2>
+        <img src="https://picsum.photos/300/400?1" alt="Affiche du meilleur film">
+        <h3>Titre du film</h3>
+        <button>Détails</button>
+        <p>Résumé du film...</p>
+      </section>
+
+      <!-- Section Films les mieux notés -->
+      <section id="films-mieux-notes">
+        <h2>Films les mieux notés</h2>
+        <div class="liste-films"> </div>
+        <button class="voir-plus">Voir plus</button>
+      </section>
+
+      <!-- Section Action -->
+      <section id="action">
+        <h2>Action</h2>
+        <div class="liste-films">
+         
+        </div>
+        <button class="voir-plus">Voir plus</button>
+      </section>
+
+      <!-- Section Comédie -->
+      <section id="comedie">
+        <h2>Comédie</h2>
+        <div class="liste-films">
+          
+        </div>
+        <button class="voir-plus">Voir plus</button>
+      </section>
+
+      <!-- Section Drame -->
+      <section id="drame">
+        <h2>Drame</h2>
+        <div class="liste-films">
+          
+        </div>
+        <button class="voir-plus">Voir plus</button>
+      </section>
+
+      <!-- Section Autres Catégories -->
+      <section id="autres-categories">
+        <h2>Autres catégories</h2>
+        <select id="choix-categorie">
+          <option value="science-fiction">Science-fiction</option>
+          <option value="romance">Romance</option>
+        </select>
+        <div class="liste-films">
+          
+        </div>
+        <button class="voir-plus">Voir plus</button>
+      </section>
+      <div id="modal" class="modal" style="display: none;">
+      <div class="modal-content">
+       <span class="close">&times;</span>
+       <div id="modal-body"></div>
+  </div>
+</div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 OCMovies</p>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
